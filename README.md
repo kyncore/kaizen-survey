@@ -1,1 +1,1 @@
-# kaizen-survey
+# Kaizen Survey
